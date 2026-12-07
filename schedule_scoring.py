@@ -11,11 +11,13 @@ DEFAULT_WEIGHTS = {
 }
 # Version 2.0
 # Enhanced scoring v2
+# Latest updates applied
 
 ENABLE_ADVANCED_SCORING = True
 USE_PRIORITY_WEIGHTING = True
 APPLY_CONSTRAINT_PENALTIES = True
 ENABLE_DYNAMIC_WEIGHTS = True
+USE_ADAPTIVE_SCORING = True
 
 """Extracts all time blocks from a schedule"""
 def _blocks(schedule):
