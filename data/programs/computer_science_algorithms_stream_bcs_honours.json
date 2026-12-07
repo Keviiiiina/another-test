@@ -1,0 +1,161 @@
+{
+  "id": "Computer_Science__Algorithms_Stream__BCS_Honours",
+  "name": "Computer Science, Algorithms Stream, B.C.S. Honours",
+  "source": "https://calendar.carleton.ca/undergrad/undergradprograms/computerscience/#Computer_Science__Algorithms_Stream__BCS_Honours",
+  "total_credits": 20,
+  "requirements": [
+    {
+      "id": "1",
+      "area": "A. Credits Included in the Major CGPA (9.0 credits)",
+      "text": "6.5 credits in:",
+      "credits": 6.5,
+      "options": [
+        {
+          "course": "COMP 1405",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1406",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1805",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2401",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2402",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2404",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2406",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2804",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3000",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3004",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3005",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3007",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3804",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "area": "A. Credits Included in the Major CGPA (9.0 credits)",
+      "text": "2.0 credits in:",
+      "credits": 2,
+      "options": [
+        {
+          "course": "COMP 3803",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4001",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4801",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4804",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "area": "A. Credits Included in the Major CGPA (9.0 credits)",
+      "text": "0.5 credit in COMP at the 4000-level",
+      "credits": 0.5,
+      "options": [
+        {
+          "subject": "COMP",
+          "level": 4000,
+          "or_above": false
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "area": "B. Credits Not Included in the Major CGPA (11.0 credits)",
+      "text": "1.5 credits in:",
+      "credits": 1.5,
+      "options": [
+        {
+          "course": "MATH 1007",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1104",
+          "credits": 0.5
+        },
+        {
+          "subject": "MATH",
+          "level": 2000,
+          "or_above": true,
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "area": "B. Credits Not Included in the Major CGPA (11.0 credits)",
+      "text": "0.5 credit in:",
+      "credits": 0.5,
+      "options": [
+        {
+          "course": "STAT 2507",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "area": "B. Credits Not Included in the Major CGPA (11.0 credits)",
+      "text": "5.0 credits in Breadth Electives",
+      "credits": 5,
+      "options": [
+        {
+          "category": "Breadth Electives"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "area": "B. Credits Not Included in the Major CGPA (11.0 credits)",
+      "text": "4.0 credits in free electives",
+      "credits": 4,
+      "options": [
+        {
+          "category": "Free electives"
+        }
+      ]
+    }
+  ]
+}

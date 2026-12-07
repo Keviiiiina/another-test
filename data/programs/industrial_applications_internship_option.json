@@ -1,0 +1,48 @@
+{
+  "id": "Industrial_Applications_Internship_Option",
+  "name": "Industrial Applications Internship Option",
+  "source": "https://calendar.carleton.ca/undergrad/undergradprograms/computerscience/#Industrial_Applications_Internship_Option",
+  "total_credits": 4,
+  "requirements": [
+    {
+      "id": "Internship Courses (4.0 credits)",
+      "area": null,
+      "text": "Internship Courses (4.0 credits)",
+      "credits": 4,
+      "options": [
+        {
+          "course": "COMP 1910",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1911",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2910",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2911",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3910",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3911",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4910",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4911",
+          "credits": 0.5
+        }
+      ]
+    }
+  ]
+}

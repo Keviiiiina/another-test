@@ -1,0 +1,227 @@
+{
+  "id": "Computer_Science_and_Mathematics__Concentration_in_Statistics_and_Computing__B_Math_Combined_Honours",
+  "name": "Computer Science and Mathematics, Concentration in Statistics and Computing, B. Math. Combined Honours",
+  "source": "https://calendar.carleton.ca/undergrad/undergradprograms/computerscience/#Computer_Science_and_Mathematics__Concentration_in_Statistics_and_Computing__B_Math_Combined_Honours",
+  "total_credits": 20,
+  "requirements": [
+    {
+      "id": "1",
+      "area": "A. Credits Included in the Major CGPA (16.5 credits)",
+      "text": "5.0 credits in:",
+      "credits": 5,
+      "options": [
+        {
+          "course": "MATH 1052",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1152",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1800",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 2001",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 2002",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 2052",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 2100",
+          "credits": 1
+        },
+        {
+          "course": "MATH 2152",
+          "credits": 0.5
+        },
+        {
+          "course": "STAT 1500",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "area": "A. Credits Included in the Major CGPA (16.5 credits)",
+      "text": "6.0 credits in:",
+      "credits": 6,
+      "options": [
+        {
+          "course": "COMP 1405",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1406",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2401",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2402",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2404",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2406",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2804",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3000",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3004",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3005",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3804",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3805",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "area": "A. Credits Included in the Major CGPA (16.5 credits)",
+      "text": "0.5 credit from:",
+      "credits": 0.5,
+      "options": [
+        {
+          "course": "COMP 4905",
+          "credits": 0.5
+        },
+        {
+          "course": "STAT 4905",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "area": "Concentration in Statistics and Computing",
+      "text": "3.0 credits in:",
+      "credits": 3,
+      "options": [
+        {
+          "course": "MATH 2454",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 3806",
+          "credits": 0.5
+        },
+        {
+          "course": "STAT 2559",
+          "credits": 0.5
+        },
+        {
+          "course": "STAT 2655",
+          "credits": 0.5
+        },
+        {
+          "course": "STAT 3558",
+          "credits": 0.5
+        },
+        {
+          "course": "STAT 3559",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "area": "Concentration in Statistics and Computing",
+      "text": "0.5 credit from:",
+      "credits": 0.5,
+      "options": [
+        {
+          "course": "STAT 3506",
+          "credits": 0.5
+        },
+        {
+          "course": "STAT 3553",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "area": "Concentration in Statistics and Computing",
+      "text": "1.0 credit in STAT at the 4000 level",
+      "credits": 1,
+      "options": [
+        {
+          "subject": "STAT",
+          "level": 4000,
+          "or_above": false
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "area": "Concentration in Statistics and Computing",
+      "text": "0.5 credit in COMP at the 4000 level",
+      "credits": 0.5,
+      "options": [
+        {
+          "subject": "COMP",
+          "level": 4000,
+          "or_above": false
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "area": "B. Credits Not Included in the Major CGPA (3.5 credits)",
+      "text": "3.5 credits not in MATH, STAT, or COMP consisting of:",
+      "credits": 3.5,
+      "options": [],
+      "parts": [
+        {
+          "id": "8a",
+          "text": "1.0 credit in Natural Science electives",
+          "credits": 1,
+          "options": [
+            {
+              "category": "Natural Science electives"
+            }
+          ]
+        },
+        {
+          "id": "8b",
+          "text": "2.5 credits from Natural Science, or Approved Arts and Social Sciences electives",
+          "credits": 2.5,
+          "options": [
+            {
+              "category": "Natural Science, or Approved Arts and Social Sciences electives"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

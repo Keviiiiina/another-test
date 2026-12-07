@@ -1,0 +1,278 @@
+{
+  "id": "Computer_Science_and_Mathematics__Concentration_in_Computing_Theory_and_Numerical_Methods__B_Math_Combined_Honours",
+  "name": "Computer Science and Mathematics, Concentration in Computing Theory and Numerical Methods, B. Math. Combined Honours",
+  "source": "https://calendar.carleton.ca/undergrad/undergradprograms/computerscience/#Computer_Science_and_Mathematics__Concentration_in_Computing_Theory_and_Numerical_Methods__B_Math_Combined_Honours",
+  "total_credits": 20,
+  "requirements": [
+    {
+      "id": "1",
+      "area": "A. Credits Included in the Major CGPA (16.0 credits)",
+      "text": "4.5 credits in:",
+      "credits": 4.5,
+      "options": [
+        {
+          "course": "MATH 1052",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1152",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1800",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 2001",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 2002",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 2052",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 2100",
+          "credits": 1
+        },
+        {
+          "course": "MATH 2152",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "area": "A. Credits Included in the Major CGPA (16.0 credits)",
+      "text": "6.0 credits in:",
+      "credits": 6,
+      "options": [
+        {
+          "course": "COMP 1405",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1406",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2401",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2402",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2404",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2406",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2804",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3000",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3004",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3005",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3804",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3805",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "area": "A. Credits Included in the Major CGPA (16.0 credits)",
+      "text": "0.5 credit from:",
+      "credits": 0.5,
+      "options": [
+        {
+          "course": "COMP 4905",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4905",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "area": "Concentration in Computing Theory and Numerical Methods",
+      "text": "3.0 credits in:",
+      "credits": 3,
+      "options": [
+        {
+          "course": "MATH 2454",
+          "credits": 0.5
+        },
+        {
+          "course": "STAT 2559",
+          "credits": 0.5
+        },
+        {
+          "course": "STAT 2655",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 3801",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 3806",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4804",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "area": "Concentration in Computing Theory and Numerical Methods",
+      "text": "0.5 credit from:",
+      "credits": 0.5,
+      "options": [
+        {
+          "course": "MATH 3001",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 3002",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 3003",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 3057",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 3008",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "area": "Concentration in Computing Theory and Numerical Methods",
+      "text": "1.0 credit from:",
+      "credits": 1,
+      "options": [
+        {
+          "course": "MATH 4109",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4801",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4802",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4803",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4805",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4806",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4807",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4808",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4811",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4816",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4821",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 4822",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "area": "Concentration in Computing Theory and Numerical Methods",
+      "text": "0.5 credit in COMP at the 3000 level or above",
+      "credits": 0.5,
+      "options": [
+        {
+          "subject": "COMP",
+          "level": 3000,
+          "or_above": true
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "area": "B. Credits Not Included in the Major CGPA (4.0 credits)",
+      "text": "4.0 credits not in MATH, STAT, or COMP consisting of:",
+      "credits": 4,
+      "options": [],
+      "parts": [
+        {
+          "id": "8a",
+          "text": "1.0 credit in Natural Science electives",
+          "credits": 1,
+          "options": [
+            {
+              "category": "Natural Science electives"
+            }
+          ]
+        },
+        {
+          "id": "8b",
+          "text": "3.0 credits from Natural Science, or Approved Arts and Social Sciences electives",
+          "credits": 3,
+          "options": [
+            {
+              "category": "Natural Science, or Approved Arts and Social Sciences electives"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

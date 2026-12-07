@@ -1,0 +1,183 @@
+{
+  "id": "Cybersecurity__BCyber_Honours",
+  "name": "Cybersecurity, B.Cyber. Honours",
+  "source": "https://calendar.carleton.ca/undergrad/undergradprograms/computerscience/#Cybersecurity__BCyber_Honours",
+  "total_credits": 20,
+  "requirements": [
+    {
+      "id": "1",
+      "area": "A. Credits Included in the Major CGPA (11.5 credits)",
+      "text": "5.0 credits in:",
+      "credits": 5,
+      "options": [
+        {
+          "course": "COMP 1405",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1406",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1805",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2401",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2402",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2404",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2406",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2804",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3000",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3004",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "area": "A. Credits Included in the Major CGPA (11.5 credits)",
+      "text": "2.5 credits in:",
+      "credits": 2.5,
+      "options": [
+        {
+          "course": "COMP 2109",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3008",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3203",
+          "credits": 0.5
+        },
+        {
+          "course": "CSEC 2108",
+          "credits": 0.5
+        },
+        {
+          "course": "CSEC 3108",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "area": "A. Credits Included in the Major CGPA (11.5 credits)",
+      "text": "1.0 credit from:",
+      "credits": 1,
+      "options": [
+        {
+          "course": "COMP 3002",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3301",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4004",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4203",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 2108",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "area": "A. Credits Included in the Major CGPA (11.5 credits)",
+      "text": "3.0 credits in:",
+      "credits": 3,
+      "options": [
+        {
+          "course": "CSEC 4000",
+          "credits": 0.5
+        },
+        {
+          "course": "CSEC 4100",
+          "credits": 0.5
+        },
+        {
+          "course": "CSEC 4200",
+          "credits": 0.5
+        },
+        {
+          "course": "CSEC 4300",
+          "credits": 0.5
+        },
+        {
+          "course": "CSEC 4900",
+          "credits": 0.5
+        },
+        {
+          "course": "CSEC 4901",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "area": "B. Credits Not Included in the Major CGPA (8.5 credits)",
+      "text": "1.0 credit in:",
+      "credits": 1,
+      "options": [
+        {
+          "course": "MATH 1007",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1104",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "area": "B. Credits Not Included in the Major CGPA (8.5 credits)",
+      "text": "0.5 credit in:",
+      "credits": 0.5,
+      "options": [
+        {
+          "course": "STAT 2507",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "area": "B. Credits Not Included in the Major CGPA (8.5 credits)",
+      "text": "7.0 credits in free electives",
+      "credits": 7,
+      "options": [
+        {
+          "category": "Free electives"
+        }
+      ]
+    }
+  ]
+}

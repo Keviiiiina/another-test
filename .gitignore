@@ -1,0 +1,11 @@
+# testing transcript data
+data/student_profile.json
+# debugging output
+data/ravenplan_report.json
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/

@@ -1,0 +1,187 @@
+{
+  "source": "https://calendar.carleton.ca/undergrad/undergradprograms/computerscience/",
+  "B.C.S.": {
+    "Industrial Applications Internship Courses": {
+      "description": "The following courses may only be taken by students participating in one of the School's industrial partnerships and can only be used as free electives in the B.C.S.:",
+      "courses": [
+        {
+          "course": "COMP 1910",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1911",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2910",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2911",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3910",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 3911",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4910",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 4911",
+          "credits": 0.5
+        }
+      ]
+    },
+    "Computer Science (COMP)": {
+      "description": "In addition to the courses with subject code COMP, the following courses offered by the Faculty of Engineering and Design are relevant to the B.C.S. program and the Combined Honours programs. These courses are counted as Computer Science credits in B.C.S., Minor in Computer Science, and Combined Honours program requirements:",
+      "courses": [
+        {
+          "course": "SYSC 3303",
+          "credits": 0.5
+        },
+        {
+          "course": "SYSC 4005",
+          "credits": 0.5
+        },
+        {
+          "course": "SYSC 4106",
+          "credits": 0.5
+        }
+      ]
+    },
+    "Breadth Electives": {
+      "description": "All courses offered by the Faculty of Arts and Social Sciences, the Faculty of Public and Global Affairs, the Sprott School of Business and the Faculty of Science except for courses in COMP, CSEC, DATA, MATH, STAT, the Faculty of Engineering and Design, and the Prohibited Courses category.",
+      "courses": []
+    },
+    "Free Electives": {
+      "description": "All courses offered by the Faculty of Arts and Social Sciences, the Faculty of Public and Global Affairs, the Faculty of Engineering and Design, the Sprott School of Business and the Faculty of Science except for courses in the Prohibited Courses category. Free electives can include COMP, CSEC, DATA, MATH and STAT courses.",
+      "courses": []
+    },
+    "Natural Science Electives": {
+      "description": "This category is defined with the B.Math. programs. See the Course Categories section on the Mathematics Program page of this Calendar for details.",
+      "courses": []
+    },
+    "Prohibited Courses": {
+      "description": "The following courses cannot be used for credit in the B.C.S., the Computer Science Minor, or any Combined Computer Science program. Note that any courses cross-listed with those on the list are also prohibited. Please carefully check the requirements. Consult an advisor before adding a minor that contains a prohibited course as a core requirement.",
+      "courses": [
+        {
+          "course": "BUSI 1401",
+          "credits": 0.5
+        },
+        {
+          "course": "BUSI 2401",
+          "credits": 0.5
+        },
+        {
+          "course": "BUSI 2402",
+          "credits": 0.5
+        },
+        {
+          "course": "BUSI 3400",
+          "credits": 0.5
+        },
+        {
+          "course": "CGSC 1005",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1001",
+          "credits": 0.5
+        },
+        {
+          "course": "ECON 1401",
+          "also": [
+            "MATH 1401"
+          ],
+          "credits": 0.5
+        },
+        {
+          "course": "ECON 1402",
+          "also": [
+            "MATH 1402"
+          ],
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1009",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1119",
+          "credits": 0.5
+        }
+      ],
+      "rules": [
+        "all 0000-level courses",
+        "and all courses in BIT, IMD, IRM, MPAD, NET, OSS, PLT and ITEC except for the following: BIT 1000, BIT 1001, BIT 1100, BIT 1101, BIT 1200, BIT 1201, BIT 2000, BIT 2004 (no longer offered), BIT 2005 (no longer offered), BIT 2007 (no longer offered), BIT 2100 (no longer offered), BIT 2300 (no longer offered), MPAD 2400, MPAD 2501 (no longer offered), MPAD 3300, MPAD 3501, MPAD 4001, MPAD 4501, MPAD 4502, MPAD 4503, MPAD 4504."
+      ]
+    }
+  },
+  "B.Cyber": {
+    "Free Electives": {
+      "description": "All courses offered by the Faculty of Arts and Social Sciences, the Faculty of Public and Global Affairs, the Faculty of Engineering and Design, the Sprott School of Business, and the Faculty of Science except for courses in the Prohibited Courses category. Free electives can include COMP, CSEC, DATA, MATH and STAT courses.",
+      "courses": []
+    },
+    "Prohibited Courses": {
+      "description": "The following courses cannot be used for credit in the B.Cyber. program. Note that any courses cross-listed with those on the list are also prohibited. Please carefully check the requirements. Consult an advisor before adding a minor that contains a prohibited course as a core requirement.",
+      "courses": [
+        {
+          "course": "BUSI 1401",
+          "credits": 0.5
+        },
+        {
+          "course": "BUSI 2401",
+          "credits": 0.5
+        },
+        {
+          "course": "BUSI 2402",
+          "credits": 0.5
+        },
+        {
+          "course": "BUSI 3400",
+          "credits": 0.5
+        },
+        {
+          "course": "CGSC 1005",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1001",
+          "credits": 0.5
+        },
+        {
+          "course": "ECON 1401",
+          "also": [
+            "MATH 1401"
+          ],
+          "credits": 0.5
+        },
+        {
+          "course": "ECON 1402",
+          "also": [
+            "MATH 1402"
+          ],
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1009",
+          "credits": 0.5
+        },
+        {
+          "course": "MATH 1119",
+          "credits": 0.5
+        }
+      ],
+      "rules": [
+        "all 0000-level courses",
+        "and all courses in BIT, IMD, IRM, MPAD, NET, OSS, PLT and ITEC except for the following: BIT 1000, BIT 1001, BIT 1100, BIT 1101, BIT 1200, BIT 1201, BIT 2000, BIT 2004 (no longer offered), BIT 2005 (no longer offered), BIT 2007 (no longer offered), BIT 2100 (no longer offered), BIT 2300 (no longer offered), MPAD 2400, MPAD 2501 (no longer offered), MPAD 3300, MPAD 3501, MPAD 4001, MPAD 4501, MPAD 4502, MPAD 4503, MPAD 4504."
+      ]
+    }
+  }
+}

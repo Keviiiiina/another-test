@@ -1,0 +1,83 @@
+{
+  "id": "Minor_in_Computer_Science",
+  "name": "Minor in Computer Science",
+  "source": "https://calendar.carleton.ca/undergrad/undergradprograms/computerscience/#Minor_in_Computer_Science",
+  "total_credits": 4,
+  "requirements": [
+    {
+      "id": "1",
+      "area": "Requirements",
+      "text": "2.5 credits in:",
+      "credits": 2.5,
+      "options": [
+        {
+          "course": "COMP 1005",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 1006",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2401",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2402",
+          "credits": 0.5
+        },
+        {
+          "course": "COMP 2404",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "area": "Requirements",
+      "text": "1.0 credit from:",
+      "credits": 1,
+      "options": [
+        {
+          "course": "COMP 1805",
+          "credits": 0.5
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "area": "Requirements",
+      "text": "0.5 credit in COMP at the 3000-level or above",
+      "credits": 0.5,
+      "options": [
+        {
+          "subject": "COMP",
+          "level": 3000,
+          "or_above": true
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "area": "Requirements",
+      "text": "Course equivalencies and transfer credits can be used for at most 2.0 credits of the minor; the remaining 2.0 credits must be courses listed in the COMP section of this Calendar",
+      "credits": null,
+      "options": [
+        {
+          "other": "Course equivalencies and transfer credits can be used for at most 2.0 credits of the minor; the remaining 2.0 credits must be courses listed in the COMP section of this Calendar"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "area": "Requirements",
+      "text": "The remaining requirements of the major discipline(s) and degree must be satisfied.",
+      "credits": null,
+      "options": [
+        {
+          "other": "The remaining requirements of the major discipline(s) and degree must be satisfied"
+        }
+      ]
+    }
+  ]
+}
