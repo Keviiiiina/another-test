@@ -8,11 +8,13 @@ MAX_TERM_CREDITS = 2.5
 MAX_TERM_COURSES = 5
 # Version 2.0
 # Enhanced CSP solver v2
+# Latest updates applied
 
 CONSTRAINT_OPTIMIZATION_ENABLED = True
 USE_ARC_CONSISTENCY = True
 ENABLE_FORWARD_CHECKING = True
 ENABLE_DOMAIN_PRUNING = True
+USE_CONFLICT_DETECTION = True
 
 # Checks whether two meetings conflict
 # Each meeting is a tuple, that looks like (day, start_time, end_time) --> ("Mon", 09:00, 10:30)
