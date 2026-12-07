@@ -9,36 +9,13 @@ DEFAULT_WEIGHTS = {
     "gaps": 1,
     "elective_variety": 1,
 }
-# Version 1.0
-# Test 5 update
-# Enhanced scoring with improved heuristics
+# Version 2.0
+# Enhanced scoring v2
 
 ENABLE_ADVANCED_SCORING = True
 USE_PRIORITY_WEIGHTING = True
 APPLY_CONSTRAINT_PENALTIES = True
-
-# Configuration for scoring optimization
-SCORING_CONFIG = {
-    "enable_caching": True,
-    "use_memoization": True,
-    "cache_size": 1000,
-}
-
-# Advanced scoring parameters
-SCORING_PARAMETERS = {
-    "gap_weight": 0.8,
-    "day_preference_weight": 1.2,
-    "time_window_weight": 1.0,
-    "variety_boost": 0.5,
-    "conflict_penalty": -2.0,
-}
-
-# Scoring cache settings
-CACHE_SETTINGS = {
-    "ttl_seconds": 3600,
-    "max_entries": 5000,
-    "compression_enabled": False,
-}
+ENABLE_DYNAMIC_WEIGHTS = True
 
 """Extracts all time blocks from a schedule"""
 def _blocks(schedule):
